@@ -6,8 +6,8 @@
     "visibility": "internal",
     "render": "nooit op publieke pagina's — alleen intern/bron",
     "language": "nl",
-    "brandName": "[Klantnaam]",
-    "domain": "[live-domein]"
+    "brandName": "BBs Solutions",
+    "domain": "www.bbss.pro"
   },
   "navigation": {
     "header": [
@@ -23,44 +23,39 @@
     ]
   },
   "cta": {
-    "primary": {
-      "label": "Plan een kennismaking",
-      "href": "/contact"
-    },
-    "secondary": {
-      "label": "Bekijk diensten",
-      "href": "/diensten"
-    }
+    "primary": { "label": "Vraag een demo aan", "href": "/contact" },
+    "secondary": { "label": "Bekijk diensten", "href": "/diensten" }
   },
   "pages": [
     {
       "id": "home",
       "slug": "/",
-      "title": "[Klantnaam] — Heldere oplossingen die direct werken",
-      "description": "Kernomschrijving van het aanbod, de doelgroep en het belangrijkste resultaat voor de klant.",
+      "title": "BBs Solutions — AI-agents en automatisering die voor jou werken",
+      "description": "Leadbots, chatbots en slimme werkstromen die jouw website omzetten in een verkoopmachine: 24/7 actief, ook als jij slaapt.",
       "sections": [
         {
           "type": "hero",
-          "heading": "Sterke hoofdtitel voor de klant",
-          "subheading": "Korte ondersteunende zin over wat de klant krijgt en waarom het relevant is.",
+          "heading": "AI-agents en automatisering die voor jou werken",
+          "subheading": "Wij bouwen leadbots, chatbots en slimme werkstromen die jouw website omzetten in een verkoopmachine: 24/7 actief, ook als jij slaapt.",
           "ctaKey": "primary"
         },
         {
           "type": "highlights",
-          "heading": "Belangrijkste voordelen",
+          "heading": "Wat wij bouwen voor jouw bedrijf",
           "items": [
-            {
-              "title": "Voordeel 1",
-              "body": "Korte, concrete toelichting op het eerste kernpunt."
-            },
-            {
-              "title": "Voordeel 2",
-              "body": "Korte, concrete toelichting op het tweede kernpunt."
-            },
-            {
-              "title": "Voordeel 3",
-              "body": "Korte, concrete toelichting op het derde kernpunt."
-            }
+            { "title": "Leadbot voor websites", "body": "Een slimme chatbot die bezoekers begroet, vragen beantwoordt en leads verzamelt, direct in je inbox of CRM." },
+            { "title": "Automatisering met n8n", "body": "Koppel Gmail, Sheets, Slack en meer. Elke lead wordt automatisch verwerkt zonder handwerk." },
+            { "title": "Website-ontwikkeling", "body": "Snelle, moderne sites in HTML, React of WordPress, gebouwd voor conversie." }
+          ]
+        },
+        {
+          "type": "highlights",
+          "heading": "Waarom een leadbot?",
+          "items": [
+            { "title": "Direct antwoord", "body": "De bot beantwoordt klantvragen direct, ook buiten kantooruren." },
+            { "title": "Automatische leadopvolging", "body": "Verzamelt naam en e-mail van bezoekers en levert die netjes af in je inbox of CRM." },
+            { "title": "24/7 actief", "body": "Je website blijft vragen beantwoorden en leads verzamelen, ook 's nachts." },
+            { "title": "Eén regel code", "body": "De widget plaats je op je eigen website met één regel code." }
           ]
         }
       ]
@@ -68,52 +63,66 @@
     {
       "id": "diensten",
       "slug": "/diensten",
-      "title": "Diensten — [Klantnaam]",
-      "description": "Overzicht van de belangrijkste diensten en werkwijze.",
+      "title": "Diensten — BBs Solutions",
+      "description": "Overzicht van de diensten: leadbots, automatisering met n8n en website-ontwikkeling.",
       "sections": [
         {
           "type": "page-header",
           "heading": "Onze diensten",
-          "subheading": "Duidelijke opbouw die makkelijk te mappen is naar blokken, secties of componenten."
+          "subheading": "Van leadbot tot complete website en automatisering: alles waarmee kleine bedrijven online sneller antwoorden en meer leads binnenhalen."
+        },
+        {
+          "type": "highlights",
+          "heading": "Waar we mee helpen",
+          "items": [
+            { "title": "Leadbot op je website", "body": "Een chatbot die bezoekers begroet, vragen beantwoordt en leads verzamelt, aangesloten op je inbox of CRM." },
+            { "title": "Automatisering met n8n", "body": "Werkstromen tussen Gmail, Sheets, Slack en andere tools, zodat elke lead automatisch wordt verwerkt." },
+            { "title": "Websites die op conversie zijn gebouwd", "body": "Snelle, moderne sites in HTML, React of WordPress, met ruimte voor de diensten die jij aanbiedt." }
+          ]
+        },
+        {
+          "type": "contact-block",
+          "heading": "Twijfel je wat past?",
+          "body": "Vraag een demo aan: we laten de leadbot live zien en bekijken samen wat het voor jouw bedrijf kan doen."
         }
       ]
     },
     {
       "id": "over-ons",
       "slug": "/over-ons",
-      "title": "Over ons — [Klantnaam]",
-      "description": "Korte introductie van het team, de werkwijze en de achtergrond van het bedrijf.",
+      "title": "Over ons — BBs Solutions",
+      "description": "BBs Solutions helpt kleine bedrijven en zelfstandigen met praktische AI-oplossingen die werken met de tools die je al hebt.",
       "sections": [
         {
           "type": "page-header",
-          "heading": "Over ons",
-          "subheading": "Korte introductie van het team en de werkwijze."
+          "heading": "Over BBs Solutions",
+          "subheading": "Praktische AI-oplossingen voor kleine bedrijven en zelfstandigen, gebouwd met de accounts en tools die je al gebruikt. Nuchter en concreet, zonder abonnementen die je niet nodig hebt."
         }
       ]
     },
     {
       "id": "contact",
       "slug": "/contact",
-      "title": "Contact — [Klantnaam]",
-      "description": "Neem direct contact op voor vragen of een vrijblijvend gesprek.",
+      "title": "Contact — BBs Solutions",
+      "description": "Vraag een demo aan of plan een kennismaking; we bekijken samen wat AI voor jouw bedrijf kan doen.",
       "sections": [
         {
           "type": "contact-block",
           "heading": "Direct contact",
-          "body": "Vul het formulier in of neem rechtstreeks contact op via de bekende kanalen."
+          "body": "Vraag een demo aan of plan een kennismaking. We bekijken samen wat een leadbot of automatisering voor jouw bedrijf kan doen, met de tools die je al hebt."
         }
       ]
     },
     {
       "id": "privacy",
       "slug": "/privacy",
-      "title": "Privacy — [Klantnaam]",
+      "title": "Privacy — BBs Solutions",
       "description": "Privacyverklaring en informatie over de verwerking van persoonsgegevens.",
       "sections": [
         {
           "type": "page-header",
           "heading": "Privacyverklaring",
-          "subheading": "Hoe wij omgaan met persoonsgegevens en welke rechten bezoekers hebben."
+          "subheading": "Hoe wij omgaan met persoonsgegevens van bezoekers en welke rechten je hebt. De volledige verklaring wordt aangevuld bij livegang van deze site."
         }
       ]
     }
