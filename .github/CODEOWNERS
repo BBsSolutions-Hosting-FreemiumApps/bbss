@@ -1,0 +1,22 @@
+# CODEOWNERS — verplichte review voor kritieke paden
+# Laatste matchende regel geldt. Zie AGENTS.md (sectie 4, Afdwinging).
+#
+# Bij de klantkopie: vervang @BenjaminSmitBBsS overal door de echte
+# GitHub-gebruiker of het echte team (benoemde approver-eigenaar).
+# De template zelf blijft neutraal — geen echte gebruikers of teams.
+
+# Bron van waarheid — Basis 0 (content, schema's, tokens, Figma-afspraken)
+/basis-0/                 @BenjaminSmitBBsS
+
+# Governance- en statusdocumenten (1-Live-regel, goedkeuringspad, log)
+/AGENTS.md                @BenjaminSmitBBsS
+/STATUS.md                @BenjaminSmitBBsS
+/CHANGELOG.md             @BenjaminSmitBBsS
+/README.md                @BenjaminSmitBBsS
+
+# CI, workflows, PR-template en dit CODEOWNERS-bestand zelf
+/.github/                 @BenjaminSmitBBsS
+/scripts/                 @BenjaminSmitBBsS
+
+# GitHub Pages-documentatie (enige gepubliceerde map op de Pages-site)
+/docs/                    @BenjaminSmitBBsS
