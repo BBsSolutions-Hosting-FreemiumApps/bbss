@@ -189,3 +189,19 @@ Alle structurele, visuele en tekstuele wijzigingen worden eerst in `basis-0/` do
 - [ ] Variant A (Edge / Astro) — Basis 0 eerst vullen (zie issue)
 - [ ] Variant B (WordPress)
 - [ ] Variant C (Next.js / App)
+
+## [2026-11-28] - Fase 2: Basis 0-content gevuld (pages.json) voor BBs Solutions
+### reden
+- Issue #1 (Fase 2): de contentbron bevatte nog template-teksten; de site-inhoud van BBs Solutions hoort eerst in Basis 0 voordat Variant A gebouwd wordt.
+
+### Gewijzigd
+- `basis-0/content/pages.json`: content gevuld op basis van de huidige bbss.pro-site (AI-agents/leadbot-positionering) — hero "AI-agents en automatisering die voor jou werken", highlights met leadbot/n8n/website-ontwikkeling en "Waarom een leadbot?", plus de pagina's diensten, over ons, contact en privacy. `meta.brandName` = "BBs Solutions" en `meta.domain` = "www.bbss.pro" (placeholder vervangen). CTA's: "Vraag een demo aan" (primair) en "Bekijk diensten" (secundair). Geen prijzen of omzet-/tijdbeloftes opgenomen (prijzen zijn nog niet definitief vastgesteld).
+- `tokens.json` bewust ongewijzigd: de template-tokens zijn geldige startwaarden; de eigen huisstijl (kleuren/fonts) is een open punt voor Ben (zie issue #1).
+
+### Governance-check
+- Validators lokaal groen: `node scripts/generate-tokens-css.mjs --check`, `node scripts/validate-content.mjs` en de domeinscan uit `validate-governance.mjs`. `STATUS.md` ongewijzigd; geen live-wissel.
+
+### Sync-status naar varianten
+- [ ] Variant A (Edge / Astro) — bouwen/syncen is de volgende fase (preview `a.bbss.pro`)
+- [ ] Variant B (WordPress)
+- [ ] Variant C (Next.js / App)
