@@ -4,8 +4,11 @@ Agency starter-template met Basis 0 (Figma tokens &amp; content) + 3 varianten (
 
 ## Aanlooproute
 
- FOLDER vCard  index.php ?
- 
+ FOLDER
+
+![Preview](preview.png)
+
+  
 - `AGENTS.md` — vaste workflow- en governanceregels; lees dit eerst (inclusief het goedkeurings- en rollbackpad én de vaste agentrollen en taakvolgorde, sectie 5).
 - `STATUS.md` — huidige live-status: machine-leesbare frontmatter, status­tabel en het canonieke wissel-overzicht (status vóór DNS).
 - `CHANGELOG.md` — log van wijzigingen, sync-status en live-wissels (incl. checkboxsemantiek).
